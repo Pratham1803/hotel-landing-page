@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Landing Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <section class="hero-banner">
+        <div class="container">
+            <header class="header">
+                <div>
+                    <a href="/" class="logo">
+                        Just<span class="title-highlight">Stay</span>
+                    </a>
+                </div>
+                
+                    <nav class="navbar" id="navbar">
+                        <ul class="nav-menu">
+                            <li>
+                                <a href="#home" class="nav-link">Home</a>
+                            </li>
+                            <li>
+                                <a href="#about" class="nav-link">About</a>
+                            </li>
+                            <li>
+                                <a href="#rooms" class="nav-link">Rooms</a>
+                            </li>
+                            <li>
+                                <a href="#services" class="nav-link">Services</a>
+                            </li>
+                            <li>
+                                <a href="#contact" class="nav-link">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>                    
+                    <a href="#" class="nav-link logout-btn" id="logout-btn">Logout</a>
+                
+                <div class="header-cta">
+                    <img src="assets/menu-01.png" alt="Menu-button" onclick="showMenu()">
+                </div>
+
+            </header>
+
+            <div class="hero-container">
+                <div class="hero-content">
+                    <p class="hero-welcome">Welcome To</p>
+                    <h1 class="hero-title">
+                        Hotel Just<span class="title-highlight">Stay</span>
+                        Ahmedabad India</h1>
+                    <p class="hero-description">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quibusdam maxime praesentium Why
+                        did the scarecrow win an award? Because he was outstanding in his field. Lorem ipsum
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                        <a href="#" class="btn btn-secondary">Explore More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Hero Section End -->
+
+
+    <!-- About Us Section Start -->
+    <section class="section aboutus-section">
+        <div class="container">
+            <div class="section-tag">
+                <div class="horizontal-line"></div>&nbsp;&nbsp;
+                <p class="section-tag-line">About Us</p>&nbsp;&nbsp;
+                <div class="horizontal-line"></div>
+            </div>
+
+
+            <div class="content-row">
+                <div class="image-card">
+                    <img src="assets/about-img.png" alt="Architecture" />
+                </div>
+
+                <div class="text-block">
+                    <h2>History of <span>JustStay</span></h2>
+                    <p class="paragraph-1">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloremque assumenda incidunt id cum.
+                        Fugiat repellat cumque delectus, at ipsum ad iure explicabo perferendis. If you're still reading
+                        this, congrats, you're officially a masochist.
+                    </p>
+                    <p class="paragraph-2">
+                        Autem temporibus, neque voluptas officiis molestiae. At vero eos et accusamus et iusto odio
+                        dignissimos ducimus. But hey, at least you’re not stuck in traffic, or worse, listening to a
+                        never-ending sales pitch, right?
+                    </p>
+                    <button>Read More</button>
+                </div>
+            </div>
+
+            <div class="content-row reverse">
+                <div class="image-card">
+                    <img src="assets/about-img.png" alt="Architecture" />
+                </div>
+                <div class="text-block">
+                    <h2>Why Choose us?</h2>
+                    <p class="paragraph-1">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloremque assumenda incidunt id cum.
+                        Fugiat repellat cumque delectus, at ipsum ad iure explicabo perferendis. Why do we press harder
+                        on the remote control when we know the batteries are weak?
+                    </p>
+                    <p class="paragraph-2">
+                        Autem temporibus, neque voluptas officiis molestiae. At vero eos et accusamus et iusto odio
+                        dignissimos ducimus. And why is it that the one time you need a pen, it’s always out of ink?
+                    </p>
+                    <button>Read More</button>
+                </div>
+            </div>
+    </section>
+
+    <section class="stats">
+        <div>
+            <h3>8</h3>
+            <p>Years of Service</p>
+        </div>
+        <div>
+            <h3>459</h3>
+            <p>Sq. Meter Area</p>
+        </div>
+        <div>
+            <h3>50</h3>
+            <p>Nice Rooms</p>
+        </div>
+        <div>
+            <h3>3786</h3>
+            <p>Happy Visitors</p>
+        </div>
+
+    </section>
+    <!-- About Us Section End -->
+
+    <!-- Our Rooms Section Start -->
+    <section class="rooms-section">
+        <div class="container">
+            <div class="section-tag">
+                <div class="horizontal-line"></div>&nbsp;&nbsp;
+                <p class="section-tag-line">Our Rooms</p>&nbsp;&nbsp;
+                <div class="horizontal-line"></div>
+            </div>
+
+            <h2 class="section-title text-block">
+                Explore Our <span>Rooms</span>
+            </h2>
+
+            <div class="room-grid">
+                <div class="room-card">
+                    <img src="assets/room1.png" alt="Junior Suite" />
+                    <p class="room-card-head">JUNIOR SUITE</p>
+                    <p class="room-card-price">$150.00 / per night</p>
+                </div>
+
+                <div class="room-card">
+                    <img src="assets/room2.png" alt="Executive Suite" />
+                    <p class="room-card-head">EXECUTIVE SUITE</p>
+                    <p class="room-card-price">$250.00 / per night</p>
+                </div>
+
+                <div class="room-card">
+                    <img src="assets/room3.png" alt="Super Deluxe" />
+                    <p class="room-card-head">SUPER DELUXE</p>
+                    <p class="room-card-price">$350.00 / per night</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Our Rooms Section END -->
+
+    <!-- Explore Our Section START -->
+
+    <section class="services">
+        <div class="container">
+            <div class="section-tag">
+                <div class="horizontal-line"></div>&nbsp;&nbsp;
+                <p class="section-tag-line">Our Services</p>&nbsp;&nbsp;
+                <div class="horizontal-line"></div>
+            </div>
+            <h2 class="section-title">
+                Explore Our <span>Services</span>
+            </h2>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="icon">
+                        <img src="assets/building 1.svg" alt="building" style="fill: aqua;">
+                    </div>
+                    <h3>Rooms & Apartment</h3>
+                    <p>Figma ipsum component variant main layer.</p>
+                </div>
+
+                <div class="service-card active">
+                    <div class="icon">
+                        <img src="assets/ranking-podium 1.png" alt="building">
+                    </div>
+                    <h3>Sports & Gaming</h3>
+                    <p>Figma ipsum component variant main layer.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">
+                        <img src="assets/restaurant 1.svg" alt="building">
+                    </div>
+                    <h3>Food & Restaurant</h3>
+                    <p>Figma ipsum component variant main layer.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">
+                        <img src="assets/candle-lotus-yoga 1.svg" alt="building">
+                    </div>
+                    <h3>Spa & Fitness</h3>
+                    <p>Figma ipsum component variant main layer.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">
+                        <img src="assets/glass-cheers 1.svg" alt="building">
+                    </div>
+                    <h3>Event & Party</h3>
+                    <p>Figma ipsum component variant main layer.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">
+                        <img src="assets/gym 1.svg" alt="building">
+                    </div>
+                    <h3>GYM & Yoga</h3>
+                    <p>Figma ipsum component variant main layer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Explore Our Section End -->
+
+    <!-- Testimonial Section Start -->
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-tag">
+                <div class="horizontal-line"></div>&nbsp;&nbsp;
+                <p class="section-tag-line">Testimonial</p>&nbsp;&nbsp;
+                <div class="horizontal-line"></div>
+            </div>
+
+            <h2 class="section-title">
+                What People <span>Say?</span>
+            </h2>
+
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <div class="quote">
+                        <img src="assets/quote-down.svg" alt="">
+                    </div>
+                    <p>
+                        Nobis voluptatem magni doloribus voluptate culpa dolor est neque
+                    </p>
+                    <h4>Rita O’Conner</h4>
+                    <span>Sandrine.luettgen@gmail.com</span>
+                </div>
+
+                <div class="testimonial">
+                    <div class="quote">
+                        <img src="assets/quote-down.svg" alt="">
+                    </div>
+                    <p>
+                        Nobis voluptatem magni doloribus voluptate culpa dolor est neque
+                    </p>
+                    <h4>Woodrow McCullough</h4>
+                    <span>Idell.Hoppe86@yahoo.com</span>
+                </div>
+
+                <div class="testimonial">
+                    <div class="quote">
+                        <img src="assets/quote-down.svg" alt="">
+                    </div>
+                    <p>
+                        Nobis voluptatem magni doloribus voluptate culpa dolor est neque
+                    </p>
+                    <h4>Veronica Hessel</h4>
+                    <span>Valentin.Homenick@gmail.com</span>
+                </div>
+
+                <div class="testimonial">
+                    <div class="quote">
+                        <img src="assets/quote-down.svg" alt="">
+                    </div>
+                    <p>
+                        Nobis voluptatem magni doloribus voluptate culpa dolor est neque
+                    </p>
+                    <h4>George Heaney</h4>
+                    <span>Liliana.Howell85@hotmail.com</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Testiomonial Section End -->
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <p class="footer-header">Just<span class="title-highlight">Stay</span></p>
+                    <p class="footer-description">Recusandae quos nesciunt veniam eum quia</p>
+                    <a href="mailto:shakihsaad256@gmail.com">
+                        shakihsaad256@gmail.com
+                    </a>
+                </div>
+
+                <div class="footer-links">
+                    <p class="footer-sub-header">Quick Links</p>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Rooms</a></li>
+                        <li><a href="#">Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <p class="footer-sub-header">Quick Links</p>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Rooms</a></li>
+                        <li><a href="#">Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <p class="footer-sub-header">Quick Links</p>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Rooms</a></li>
+                        <li><a href="#">Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <p class="footer-sub-header">Quick Links</p>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Rooms</a></li>
+                        <li><a href="#">Services</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/general.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+@media (max-width: 768px) {
+  /* Header and Hero Section Start */
+  .header-cta {
+    display: inline;
+  }
+
+  nav {
+    display: block;
+  }
+
+  .navbar,
+  .logout-btn {
+    display: none;
+  }
+
+  .nav-menu li {
+    display: block;
+    margin: 0px 15px;
+  }
+
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  /* Hero Section END */
+
+  /* About US Section Start */
+
+  .content-row {
+    display: block;
+    gap: 20px;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  /* About US Section End */
+
+  /* Rooms Section Start */
+  .room-grid {
+    grid-template-columns: 1fr;
+  }
+  /* Rooms Section End */
+
+  /* Services Section Start */
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .image-card,
+  .service-card {
+    width: 100%;
+    height: auto;
+  }
+  /* Services Section End */
+
+  /* Testimonial Section Start */
+  .testimonial-grid {
+    display: block;
+  }
+
+  .testimonial {
+    margin-top: 50px;
+  }
+  /* Testimonial Section END */
+
+  /* Footer Section Start */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1/2;
+    grid-column-end: 3;
+  }
+  /* Footer Section End */
+}

@@ -1,0 +1,496 @@
+/* General CSS */
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+img {
+  max-width: 100%;
+}
+
+body {
+  line-height: 1.5;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a {
+  color: #fff;
+  overflow-wrap: break-word;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.section-tag {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.section-tag-line {
+  color: #616161;
+  font-weight: 600;
+}
+
+.horizontal-line {
+  width: 30px;
+  height: 2px;
+  background-color: #616161;
+}
+
+.container {
+  max-width: 1290px;  
+  width: 100%;
+  margin: 0 auto;  
+  position: relative;
+  padding: 0 20px;
+}
+
+.text-block h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #424242;
+}
+
+.text-block h2 span {
+  color: #ff8d41;
+}
+
+/* General CSS END */
+
+/* Hero Section CSS Start */
+.header-cta{
+  display: none;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+}
+
+
+.nav-menu li {
+  display: inline-block;
+  margin: 0px 15px;
+}
+
+.logo {
+  justify-self: left;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.title-highlight {
+  color: orange;
+}
+
+.hero-content {
+  max-width: 600px;
+  width: 100%;
+}
+
+.hero-banner {
+  min-height: 100vh;
+  background-image: url("../assets/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;  
+  flex-direction: column;
+}
+
+.hero-banner .container{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;  
+  padding-top: 50px;
+  padding-bottom: 80px;
+}
+
+.hero-container {
+  margin-top: auto;
+  position: relative;
+}
+
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-welcome {
+  font-size: 15px;
+}
+
+.hero-title {
+  font-size: 64px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  margin-top: 60px;
+}
+
+.btn-primary {
+  background-color: orange;
+  padding: 12px 25px;
+  font-weight: 600;
+  border-radius: 12px;
+}
+
+.btn-secondary {
+  padding: 12px 25px;
+  border: 2px solid white;
+  font-weight: 600;
+  border-radius: 12px;
+  margin-left: 15px;
+}
+/* Hero Section CSS END */
+
+/* About Us Section CSS Start */
+.content-row {
+  margin-top: 100px;
+  display: flex;
+  align-items: flex-start;
+  gap: 100px;
+  margin-bottom: 100px;
+}
+
+.content-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.image-card {
+  background: #fff;
+  padding: 12px;
+  width: 520px;
+  height: 360px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.image-card img {    
+  border-radius: 18px;
+}
+
+.text-block {
+  flex: 1;
+}
+
+.paragraph-1 {
+  margin-bottom: 16px;
+  color: #424242;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.paragraph-2 {
+  margin-bottom: 16px;
+  color: #9e9e9e;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.text-block button {
+  margin-top: 10px;
+  padding: 10px 22px;
+  border: 2px solid #ff8d41;
+  background: transparent;
+  color: #ff8d41;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.text-block button:hover {
+  background: #ff8d41;
+  color: #fff;
+}
+
+.stats {
+  background: #ff8d41;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.stats h3 {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.stats p {
+  font-size: 14px;
+}
+
+/* About Us Section CSS END */
+
+/* Our Rooms Section Start */
+.rooms {
+  background: #fafafa;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section-title {
+  text-align: center;
+  color: #424242;
+  font-size: 40px;
+  margin-bottom: 100px;
+  margin-top: 24px;
+}
+
+.section-title span {
+  color: #ff8d41;
+}
+
+.room-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.room-card {
+  background: #fff;
+  padding-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-6px);
+}
+
+.room-card img {
+  width: 100%;
+  display: block;
+}
+
+.room-card-head {
+  color: #424242;
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 16px;
+  margin-top: 24px;
+  letter-spacing: 1px;
+}
+
+.room-card-price {
+  margin-top: 8px;
+  color: #757575;
+  font-size: 14px;
+  text-align: center;
+}
+/* Our Rooms Section END */
+
+/* Explore Our Section Start */
+.services {
+  padding: 80px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.services-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  
+  gap: 40px;
+}
+
+.service-card {
+  padding: 50px 30px;
+  border: 1px solid #eee;
+  transition: all 0.3s ease;
+  width: 350px;
+  height: 258px;
+}
+
+.service-card .icon {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #ff8d41;
+  display: flex;
+  justify-content: center;
+}
+
+.service-card h3 {
+  margin-bottom: 12px;
+  color: #666;
+  font-size: 18px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.6;
+}
+
+.service-card.active {
+  background: #ff8d41;
+  border-color: #ff8d41;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.service-card.active p {
+  color: white;
+}
+
+.service-card.active h3 {
+  color: white;
+}
+/* Explore Our Section End */
+
+/* Testimonial Section Start */
+.testimonials {
+  padding: 80px 20px;
+  text-align: center;
+  background: #fff;
+}
+
+.testimonial-grid {  
+  margin: 60px auto 0;
+  display: flex;  
+  /* flex-direction: column; */
+  gap: 40px;
+}
+
+.testimonial {
+  padding: 0 10px;
+}
+
+.testimonial .quote {
+  font-size: 40px;
+  color: #ff8d41;
+  margin-bottom: 20px;
+  line-height: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial p {
+  font-size: 16px;
+  color: #757575;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.testimonial h4 {
+  color: #424242;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.testimonial span {
+  font-size: 13px;
+  color: #999;
+}
+
+/* Testimonial Section End */
+
+/* Footer Section Start */
+.footer {
+  margin-top: 100px;
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.footer-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;    
+  grid-template-columns: 2fr repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-header {
+  color: #424242;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.footer-description {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+.footer-brand a {
+  font-size: 14px;
+  color: #777;
+  text-decoration: none;
+}
+
+.footer-sub-header {
+  color: #000;
+  font-size: 16px;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  font-size: 14px;
+  color: #777;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #ff8d41;
+}
+/* Footer Section END */
